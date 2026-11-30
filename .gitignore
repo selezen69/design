@@ -1,6 +1,29 @@
+# зависимости и сборка
 node_modules
 dist
-.env
-.env.local
+build
+.vite
+.cache
+coverage
+
+# деплой
 .vercel
-.env*
+
+# окружение и ключи
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# логи и системный мусор
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# локальные данные агентов и инструментов
+.agents/
+.claude/worktrees/
+.claude/settings.local.json
+.impeccable/live/
